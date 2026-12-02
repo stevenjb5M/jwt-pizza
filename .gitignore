@@ -10,3 +10,4 @@ dist
 /blob-report/
 /playwright/.cache/
 .nyc_output
+chaosLog.txt
