@@ -4,7 +4,7 @@
 
 On Dec 2 between 19:13 and 19:15 UTC, nobody could buy a pizza on JWT Pizza. Every order failed with `Failed to fulfill order at factory`. The cause was a chaos test from the JWT Pizza Factory, which makes every pizza for my service.
 
-My alert `Chaos link in factory response` caught it and called and texted me. I opened the factory's chaos link from the failed order, and orders started working again. All orders failed for about 2.5 minutes.
+My alert `Chaos link in factory response` caught it and called and texted me. I opened the factory's chaos link from the failed order, and orders started working again. All orders failed for about 2.5 minutes. This was a high-severity incident because nobody could buy a pizza.
 
 ## Detection
 
